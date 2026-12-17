@@ -1,0 +1,1802 @@
+{
+ "schema": 1,
+ "items": [
+  {
+   "term": "热失控",
+   "english": "thermal runaway",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "935",
+   "all_total": "3856",
+   "variants": [
+    "热失控"
+   ],
+   "example": "两种触发方式下硬壳电池的热失控预警裕度均高于软包电池。"
+  },
+  {
+   "term": "膨胀力",
+   "english": "expansion force",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "594",
+   "all_total": "662",
+   "variants": [
+    "膨胀力"
+   ],
+   "example": "模组热扩散过程中,电芯喷阀时所检测到的膨胀力逐渐降低。"
+  },
+  {
+   "term": "荷电状态（SOC）",
+   "english": "state of charge",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "572",
+   "all_total": "2308",
+   "variants": [
+    "SOC",
+    "电荷状态",
+    "荷电状态",
+    "荷电状态（SOC）"
+   ],
+   "example": "SOC>100%的电池在过热热失控过程中,膨胀力能够更早地提示异常,且热失控预警裕度随SOC的增加而增大。"
+  },
+  {
+   "term": "负极",
+   "english": "negative electrode / anode",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "569",
+   "all_total": "1459",
+   "variants": [
+    "负极",
+    "阳极"
+   ],
+   "example": "考虑负极电位和温度约束,以充电时间最短为目标,基于电化学-热耦合模型构建优化模型,借助主动学习高效求解。"
+  },
+  {
+   "term": "电池模组",
+   "english": "battery module",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "545",
+   "all_total": "738",
+   "variants": [
+    "模组",
+    "电池模组"
+   ],
+   "example": "模组热扩散过程中,电芯喷阀时所检测到的膨胀力逐渐降低。"
+  },
+  {
+   "term": "析锂",
+   "english": "lithium plating",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "492",
+   "all_total": "547",
+   "variants": [
+    "析锂"
+   ],
+   "example": "3)基于弛豫电压建模的析锂在线检测方法。"
+  },
+  {
+   "term": "过充",
+   "english": "overcharge",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "433",
+   "all_total": "1655",
+   "variants": [
+    "过充"
+   ],
+   "example": "过热中磷酸铁锂硬壳电池的热失控预警裕度高于三元电池,过充中情况则相反。"
+  },
+  {
+   "term": "单体电池",
+   "english": "battery cell",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "418",
+   "all_total": "741",
+   "variants": [
+    "单体电池",
+    "电芯"
+   ],
+   "example": "模组热扩散过程中,电芯喷阀时所检测到的膨胀力逐渐降低。"
+  },
+  {
+   "term": "快充/快速充电",
+   "english": "fast charging",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "399",
+   "all_total": "433",
+   "variants": [
+    "快充",
+    "快充/快速充电",
+    "快速充电"
+   ],
+   "example": "4)基于电-热耦合机理模型的宽温域快充策略优化方法。"
+  },
+  {
+   "term": "预警",
+   "english": "early warning",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "384",
+   "all_total": "2232",
+   "variants": [
+    "预警"
+   ],
+   "example": "两种触发方式下硬壳电池的热失控预警裕度均高于软包电池。"
+  },
+  {
+   "term": "电极",
+   "english": "electrode",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "264",
+   "all_total": "646",
+   "variants": [
+    "电极"
+   ],
+   "example": "然而,此类电池的电极往往较厚,锂离子传输受限,充电速度通常较慢。"
+  },
+  {
+   "term": "仿真",
+   "english": "simulation",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "257",
+   "all_total": "691",
+   "variants": [
+    "仿真"
+   ],
+   "example": "验证表明,模型能够准确仿真端电压与温度响应:模型端电压的平均绝对百分比误差不超过0.89%,最高温度的平均绝对误差不超过0.60◦C。"
+  },
+  {
+   "term": "锂离子电池",
+   "english": "lithium-ion battery",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "249",
+   "all_total": "3202",
+   "variants": [
+    "锂电池",
+    "锂离子电池"
+   ],
+   "example": "高比能电池是近年来锂离子电池领域的重点发展方向。"
+  },
+  {
+   "term": "热失控传播（扩展）",
+   "english": "thermal runaway propagation",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "212",
+   "all_total": "738",
+   "variants": [
+    "扩展",
+    "热失控传播",
+    "热失控传播（扩展）",
+    "热失控扩展",
+    "热扩散"
+   ],
+   "example": "模组热扩散过程中,电芯喷阀时所检测到的膨胀力逐渐降低。"
+  },
+  {
+   "term": "热扩散",
+   "english": "thermal runaway propagation",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "202",
+   "all_total": "214",
+   "variants": [
+    "热扩散"
+   ],
+   "example": "模组热扩散过程中,电芯喷阀时所检测到的膨胀力逐渐降低。"
+  },
+  {
+   "term": "充电策略",
+   "english": "charging strategy",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "193",
+   "all_total": "212",
+   "variants": [
+    "充电策略"
+   ],
+   "example": "结果表明,优化得到的多阶段恒流充电策略相较于推荐快充策略的充电速度提升了至少26.5%,并且在500个循环周期后,两种充电策略下电池的健康状态基本一致,老化模式也未发生变化"
+  },
+  {
+   "term": "高比能电池",
+   "english": "high specific-energy battery",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "183",
+   "all_total": "200",
+   "variants": [
+    "高比能电池",
+    "高比能锂离子电池"
+   ],
+   "example": "高比能电池是近年来锂离子电池领域的重点发展方向。"
+  },
+  {
+   "term": "正极",
+   "english": "positive electrode / cathode",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "174",
+   "all_total": "977",
+   "variants": [
+    "正极",
+    "阴极"
+   ],
+   "example": "电化学诊断、拆解表征与模型仿真表明,每次反向脉冲均能主动去极化,长期作用下削弱了极化累积与析锂、电解液分解、正极颗粒开裂等老化损伤之间的正反馈,延缓了后期容量的快速衰减。"
+  },
+  {
+   "term": "电解液",
+   "english": "electrolyte",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "171",
+   "all_total": "546",
+   "variants": [
+    "电解液"
+   ],
+   "example": "电化学诊断、拆解表征与模型仿真表明,每次反向脉冲均能主动去极化,长期作用下削弱了极化累积与析锂、电解液分解、正极颗粒开裂等老化损伤之间的正反馈,延缓了后期容量的快速衰减。"
+  },
+  {
+   "term": "参数辨识",
+   "english": "parameter identification",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "152",
+   "all_total": "226",
+   "variants": [
+    "参数辨识"
+   ],
+   "example": "然而,其参数辨识结果的稳定性和可信性,却缺乏深入研究。"
+  },
+  {
+   "term": "内部短路（内短路）",
+   "english": "internal short circuit",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "151",
+   "all_total": "1486",
+   "variants": [
+    "内短路",
+    "内部短路",
+    "内部短路（内短路）"
+   ],
+   "example": "(2)阐明了电池单体过热热失控多场信号的响应行为及安全边界,发现从磷酸铁锂电池开始受热至安全阀开启阶段,电压信号并未表现出明显的异常特征,而膨胀力信号呈现有3个特征峰,分别对应于喷阀、内短路和热失控状态。"
+  },
+  {
+   "term": "弛豫电压",
+   "english": "relaxation voltage",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "151",
+   "all_total": "167",
+   "variants": [
+    "弛豫电压"
+   ],
+   "example": "3)基于弛豫电压建模的析锂在线检测方法。"
+  },
+  {
+   "term": "磷酸铁锂电池",
+   "english": "lithium iron phosphate battery",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "150",
+   "all_total": "343",
+   "variants": [
+    "磷酸铁锂",
+    "磷酸铁锂电池"
+   ],
+   "example": "过热中磷酸铁锂硬壳电池的热失控预警裕度高于三元电池,过充中情况则相反。"
+  },
+  {
+   "term": "环境温度",
+   "english": "ambient temperature",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "136",
+   "all_total": "540",
+   "variants": [
+    "环境温度"
+   ],
+   "example": "主要研究内容及结论如下:(1)针对电池单体热失控多场信号演变时序及机理不清的问题,基于多传感联用技术,揭示了不同充电倍率及不同环境温度条件下,电池过充热失控过程中温度、电压、气体浓度和膨胀力信号的演变规律,厘清了“热-电-气-力”多场信号在单体热失控演化过程中提示异常的时序关系,发现能够通过膨胀力更早地检测到电池的异常状态。"
+  },
+  {
+   "term": "数据驱动",
+   "english": "data-driven",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "131",
+   "all_total": "717",
+   "variants": [
+    "数据驱动"
+   ],
+   "example": "本文主要工作如下:1)数据驱动的机理模型参数辨识方法的可信性分析。"
+  },
+  {
+   "term": "充电倍率",
+   "english": "charging rate",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "125",
+   "all_total": "439",
+   "variants": [
+    "充电倍率"
+   ],
+   "example": "主要研究内容及结论如下:(1)针对电池单体热失控多场信号演变时序及机理不清的问题,基于多传感联用技术,揭示了不同充电倍率及不同环境温度条件下,电池过充热失控过程中温度、电压、气体浓度和膨胀力信号的演变规律,厘清了“热-电-气-力”多场信号在单体热失控演化过程中提示异常的时序关系,发现能够通过膨胀力更早地检测到电池的异常状态。"
+  },
+  {
+   "term": "副反应",
+   "english": "side reaction",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "121",
+   "all_total": "226",
+   "variants": [
+    "副反应"
+   ],
+   "example": "若直接增大充电电流,极化和温升将显著加剧,负极还易发生析锂及副反应,加速电池老化,使快充与长寿命相互掣肘。"
+  },
+  {
+   "term": "早期预警",
+   "english": "early warning",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "107",
+   "all_total": "148",
+   "variants": [
+    "早期预警"
+   ],
+   "example": "(4)针对电池热失控早期预警裕度不高的问题,定量构建了电池安全失效的多场信号判据,提出了基于多场信号特征的早期预警方法。"
+  },
+  {
+   "term": "预警裕度（提前量）",
+   "english": "early warning margin",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "105",
+   "all_total": "115",
+   "variants": [
+    "提前量",
+    "预警时间裕度",
+    "预警裕度",
+    "预警裕度（提前量）"
+   ],
+   "example": "两种触发方式下硬壳电池的热失控预警裕度均高于软包电池。"
+  },
+  {
+   "term": "弛豫时间分布（DRT）",
+   "english": "distribution of relaxation times",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "94",
+   "all_total": "223",
+   "variants": [
+    "DRT",
+    "弛豫时间分布",
+    "弛豫时间分布（DRT）"
+   ],
+   "example": "首先,引入弛豫时间分布方法对电池去极化过程的弛豫电压曲线进行建模;随后,基于前述构建的电-热耦合机理模型,分别仿真电池在不同析锂情况下的弛豫电压曲线,验证了弛豫时间分布方法可对无析锂的弛豫电压实现高精度建模,而对析锂后的弛豫电压却无法准确描述;并由此提出了基于弛豫电压建模误差的析锂在线检测方法;最后,通过实验测试验证了所提方法在不同充电场景下的析锂检测有效性。"
+  },
+  {
+   "term": "预警方法",
+   "english": "early warning method",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "87",
+   "all_total": "161",
+   "variants": [
+    "预警方法"
+   ],
+   "example": "验证了该预警方法对磷酸铁锂和三元镍钴锰酸锂两种材料体系的软包和硬壳电池单体,在过充和过热两种触发方式下均有效。"
+  },
+  {
+   "term": "热失控预警",
+   "english": "thermal runaway early warning",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "86",
+   "all_total": "118",
+   "variants": [
+    "热失控预警"
+   ],
+   "example": "两种触发方式下硬壳电池的热失控预警裕度均高于软包电池。"
+  },
+  {
+   "term": "产热",
+   "english": "heat generation",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "78",
+   "all_total": "757",
+   "variants": [
+    "产热"
+   ],
+   "example": "电池热失控发生之前,通常会经过一个安全失效阶段,在这一阶段内电池缓慢副反应产热,直至电池温度达到一个临界阈值后才触发单体热失控[15]。"
+  },
+  {
+   "term": "安全阀/泄压",
+   "english": "safety valve",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "75",
+   "all_total": "206",
+   "variants": [
+    "安全阀",
+    "安全阀/泄压",
+    "泄压"
+   ],
+   "example": "(2)阐明了电池单体过热热失控多场信号的响应行为及安全边界,发现从磷酸铁锂电池开始受热至安全阀开启阶段,电压信号并未表现出明显的异常特征,而膨胀力信号呈现有3个特征峰,分别对应于喷阀、内短路和热失控状态。"
+  },
+  {
+   "term": "扩散过程",
+   "english": "diffusion process",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "73",
+   "all_total": "117",
+   "variants": [
+    "扩散过程"
+   ],
+   "example": "模组热扩散过程中,电芯喷阀时所检测到的膨胀力逐渐降低。"
+  },
+  {
+   "term": "电池安全",
+   "english": "battery safety",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "73",
+   "all_total": "173",
+   "variants": [
+    "电池安全"
+   ],
+   "example": "本文研究可为电池安全管理提供重要的理论与方法参考"
+  },
+  {
+   "term": "产气",
+   "english": "gas generation",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "72",
+   "all_total": "98",
+   "variants": [
+    "产气"
+   ],
+   "example": "并使用超声、CT和SEM表征技术探明了当该电池以1C过充至约105%SOC时,其负极析锂、反应产气导致电池膨胀。"
+  },
+  {
+   "term": "隔膜",
+   "english": "separator",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "69",
+   "all_total": "525",
+   "variants": [
+    "隔膜"
+   ],
+   "example": "结果表明,数据驱动法针对正极电导率、负极电导率和隔膜厚度等部分参数无法实现可靠辨识,但这并不会导致机理模型在电压和负极电位等内部状态的仿真出现显著失真,即由数据驱动法辨识得到的机理模型在状态估计和快充优化等领域具备实用价值。"
+  },
+  {
+   "term": "温升速率",
+   "english": "temperature rise rate",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "65",
+   "all_total": "320",
+   "variants": [
+    "温升速率"
+   ],
+   "example": "Sarkar等[52]通过构建准二维热模型分析了环境温度和充电倍率对LFP电池热反应特性的影响,结果表明在标定温度下,相比于欧姆产热,电池的极化产热占总产热的比重最高,电池的温升速率随着充电倍率的增加而增大。"
+  },
+  {
+   "term": "健康状态（SOH）",
+   "english": "state of health",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "65",
+   "all_total": "817",
+   "variants": [
+    "SOH",
+    "健康状态",
+    "健康状态（SOH）"
+   ],
+   "example": "结果表明,优化得到的多阶段恒流充电策略相较于推荐快充策略的充电速度提升了至少26.5%,并且在500个循环周期后,两种充电策略下电池的健康状态基本一致,老化模式也未发生变化"
+  },
+  {
+   "term": "热失控触发（诱发）",
+   "english": "thermal runaway initiation",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "64",
+   "all_total": "153",
+   "variants": [
+    "热失控触发",
+    "热失控触发（诱发）",
+    "热失控诱发",
+    "诱发"
+   ],
+   "example": "欧阳东旭[22]进一步探究了锂离子电池在典型滥用工况下的热-电行为,指出过充可使电池温度迅速超过热失控触发阈值,且伴随有大量的可燃气体释放,并揭示了极端温度环境对锂离子电池一致性的影响。"
+  },
+  {
+   "term": "容量衰减",
+   "english": "capacity degradation",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "50",
+   "all_total": "147",
+   "variants": [
+    "容量衰减"
+   ],
+   "example": "并通过表征实验前、后的5个电池样品,验证了模组内1#电芯容量衰减、欧姆阻抗增大,该电芯异常,而其余电芯正常,从而验证了预警方法的可靠性。"
+  },
+  {
+   "term": "循环寿命",
+   "english": "cycle life",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "50",
+   "all_total": "119",
+   "variants": [
+    "循环寿命"
+   ],
+   "example": "结果表明,与同速多阶段恒流策略相比,所提策略明显延长了电池循环寿命;其3只电池的寿命同时均高于标准策略下的全部电池,中位寿命提高7.8%,实现了长寿命快充。"
+  },
+  {
+   "term": "循环老化",
+   "english": "cycle aging",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "49",
+   "all_total": "211",
+   "variants": [
+    "循环老化"
+   ],
+   "example": "在寿命与机制分析方面,针对反向脉冲对长期老化的作用缺乏系统认识的问题,以同速的多阶段恒流策略和手册标准策略为对照开展循环老化实验。"
+  },
+  {
+   "term": "电化学阻抗谱（EIS）",
+   "english": "electrochemical impedance spectroscopy",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "47",
+   "all_total": "332",
+   "variants": [
+    "EIS",
+    "电化学阻抗谱",
+    "电化学阻抗谱（EIS）",
+    "阻抗谱"
+   ],
+   "example": "锂离子电池作为一个复杂的电化学系统,其热失控过程通常在多个物理场上表现出多样化的行为特征,可以借助不同的物理信号来表征电池的安全状态,常用的物理信号主要包括电池的温度、电压、开阀声音、喷阀压力、电化学阻抗谱(ElectrochemicalI…"
+  },
+  {
+   "term": "优化模型",
+   "english": "optimization model",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "46",
+   "all_total": "134",
+   "variants": [
+    "优化模型"
+   ],
+   "example": "考虑负极电位和温度约束,以充电时间最短为目标,基于电化学-热耦合模型构建优化模型,借助主动学习高效求解。"
+  },
+  {
+   "term": "安全预警",
+   "english": "safety warning",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "42",
+   "all_total": "125",
+   "variants": [
+    "安全预警"
+   ],
+   "example": "目前电池单体热失控过程伴随一系列复杂且剧烈的副反应,并涉及“热-电-气-力”等多物理场的相互耦合,多场信号的演变时序及机理不清;模组热扩散过程中,热失控电池能量释放及传递路径多样,热扩散多场演化过程不明;同时传统电、热信号特征滞后,早期安全预警裕度不高。"
+  },
+  {
+   "term": "电化学-热耦合模型",
+   "english": "electrochemical-thermal model",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "42",
+   "all_total": "50",
+   "variants": [
+    "电化学-热耦合模型"
+   ],
+   "example": "考虑负极电位和温度约束,以充电时间最短为目标,基于电化学-热耦合模型构建优化模型,借助主动学习高效求解。"
+  },
+  {
+   "term": "等效电路模型（ECM）",
+   "english": "equivalent circuit model",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "38",
+   "all_total": "234",
+   "variants": [
+    "ECM",
+    "等效电路模型",
+    "等效电路模型（ECM）"
+   ],
+   "example": "快充优化中常用的电池模型主要包括等效电路模型和电化学模型。"
+  },
+  {
+   "term": "极化过程",
+   "english": "polarization process",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "34",
+   "all_total": "251",
+   "variants": [
+    "极化过程"
+   ],
+   "example": "首先,引入弛豫时间分布方法对电池去极化过程的弛豫电压曲线进行建模;随后,基于前述构建的电-热耦合机理模型,分别仿真电池在不同析锂情况下的弛豫电压曲线,验证了弛豫时间分布方法可对无析锂的弛豫电压实现高精度建模,而对析锂后的弛豫电压却无法准确描述;并由此提出了基于弛豫电压建模误差的析锂在线检测方法;最后,通过实验测试验证了所提方法在不同充电场景下的析锂检测有效性。"
+  },
+  {
+   "term": "内阻",
+   "english": "internal resistance",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "32",
+   "all_total": "1066",
+   "variants": [
+    "内阻"
+   ],
+   "example": "Wang等[51]揭示了锂离子电池在不同健康状态(StateofHealth,SOH)下的热反应演变机制,发现随着SOC的升高,正极材料因粘结剂氧化而逐渐脱落;当SOC达到120%时,隔膜孔隙率显著降低,导致电池内阻增加。"
+  },
+  {
+   "term": "活性材料",
+   "english": "active material",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "30",
+   "all_total": "135",
+   "variants": [
+    "活性材料"
+   ],
+   "example": "为提高储能能力,高比能电池通常采用高容量活性材料和高面容量电极。"
+  },
+  {
+   "term": "温度场",
+   "english": "temperature field",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "29",
+   "all_total": "81",
+   "variants": [
+    "温度场"
+   ],
+   "example": "首先,根据前述辨识得到的电-热耦合机理模型,综合考虑策略充电速度、析锂风险和温升情况等因素,构建了面向多阶段恒流充电的快充策略优化模型;然后,基于该优化模型求解结果分析了阶段数对于充电策略性能的影响,并确定4阶段恒流充电策略为最优方案;在此基础上,针对真实高比能电池优化得到低温、常温和高温三个温度场景的安全无析锂快充策略,并通过实验验证各温度场景的最优快充策略均有效提升了充电速度,且避免了析锂反应发生;最后,针对常温下的最优快充策略开展了高比能电池的长期循环老化测试,以分析快充策略对电池老化的影响。"
+  },
+  {
+   "term": "电池管理系统（BMS）",
+   "english": "battery management system",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "28",
+   "all_total": "110",
+   "variants": [
+    "BMS",
+    "电池管理系统",
+    "电池管理系统（BMS）"
+   ],
+   "example": "此外,对于串联模组,如果电池管理系统(BatteryManagementSystem,BMS)没有监测每个电芯的电压,由于电芯老化后一致性劣化,单体电芯之间的电特性存在不一致性,因此通过监测模组总电压的举措难以检测到模组内局部电芯个体的异常…"
+  },
+  {
+   "term": "固体电解质界面膜（SEI）",
+   "english": "solid electrolyte interphase",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "27",
+   "all_total": "768",
+   "variants": [
+    "SEI",
+    "SEI膜",
+    "固体电解质界面膜",
+    "固体电解质界面膜（SEI）"
+   ],
+   "example": "电池安全失效触发及演化过程中时常伴随有固体电解质界面膜(SolidElectrolyteInterphase,SEI)分解、电解液氧化、正负极产气等系列副反应[16],[17]。"
+  },
+  {
+   "term": "热滥用",
+   "english": "thermal abuse",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "27",
+   "all_total": "72",
+   "variants": [
+    "热滥用"
+   ],
+   "example": "1.2国内外研究现状1.2.1锂离子电池单体热失控“热失控”是指电池在遭受热滥用、电滥用和机械滥用后,内部发生放热连锁反应并导致电池急剧升温而过热的现象[14]。"
+  },
+  {
+   "term": "安全边界",
+   "english": "safety boundary",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "26",
+   "all_total": "46",
+   "variants": [
+    "安全边界"
+   ],
+   "example": "(2)阐明了电池单体过热热失控多场信号的响应行为及安全边界,发现从磷酸铁锂电池开始受热至安全阀开启阶段,电压信号并未表现出明显的异常特征,而膨胀力信号呈现有3个特征峰,分别对应于喷阀、内短路和热失控状态。"
+  },
+  {
+   "term": "热失控行为",
+   "english": "thermal runaway behavior",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "25",
+   "all_total": "68",
+   "variants": [
+    "热失控行为"
+   ],
+   "example": "当前被动的安全防护手段往往难以防止锂离子电池热失控行为的发生,也无法有效遏制锂离子电池储能电站的安全事故。"
+  },
+  {
+   "term": "实验验证",
+   "english": "experimental validation",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "22",
+   "all_total": "88",
+   "variants": [
+    "实验验证"
+   ],
+   "example": "首先,根据前述辨识得到的电-热耦合机理模型,综合考虑策略充电速度、析锂风险和温升情况等因素,构建了面向多阶段恒流充电的快充策略优化模型;然后,基于该优化模型求解结果分析了阶段数对于充电策略性能的影响,并确定4阶段恒流充电策略为最优方案;在此基础上,针对真实高比能电池优化得到低温、常温和高温三个温度场景的安全无析锂快充策略,并通过实验验证各温度场景的最优快充策略均有效提升了充电速度,且避免了析锂反应发生;最后,针对常温下的最优快充策略开展了高比能电池的长期循环老化测试,以分析快充策略对电池老化的影响。"
+  },
+  {
+   "term": "安全管理",
+   "english": "safety management",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "16",
+   "all_total": "358",
+   "variants": [
+    "安全管理"
+   ],
+   "example": "本文研究可为电池安全管理提供重要的理论与方法参考"
+  },
+  {
+   "term": "储能电站",
+   "english": "energy storage station",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "14",
+   "all_total": "22",
+   "variants": [
+    "储能电站"
+   ],
+   "example": "近年来电动汽车和储能电站安全事故频发,核心问题在于电池热失控。"
+  },
+  {
+   "term": "热稳定性",
+   "english": "thermal stability",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "12",
+   "all_total": "71",
+   "variants": [
+    "热稳定性"
+   ],
+   "example": "Mao等[61]基于ARC全面探究了锂离子电池的热稳定性,发现在100%和120%SOC下,正极参与反应的产热量占比超过80%。"
+  },
+  {
+   "term": "电解液分解",
+   "english": "electrolyte decomposition",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "12",
+   "all_total": "53",
+   "variants": [
+    "电解液分解"
+   ],
+   "example": "电化学诊断、拆解表征与模型仿真表明,每次反向脉冲均能主动去极化,长期作用下削弱了极化累积与析锂、电解液分解、正极颗粒开裂等老化损伤之间的正反馈,延缓了后期容量的快速衰减。"
+  },
+  {
+   "term": "内部温度",
+   "english": "internal temperature",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "11",
+   "all_total": "302",
+   "variants": [
+    "内部温度"
+   ],
+   "example": "中国农业大学Xu等[32]指出热失控时电池内部温度远远高于其表面温度,圆柱电池内、外部最大温差达621.8°C,而软包与硬壳电池的最大温差分别为517.3°C和577.6°C。"
+  },
+  {
+   "term": "预警策略",
+   "english": "early warning strategy",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "11",
+   "all_total": "23",
+   "variants": [
+    "预警策略"
+   ],
+   "example": "华北电力大学余抒阳[30]深入探究了锂离子电池热失控的释热机理,明确了热失控初期的主导反应主要包括SEI膜分解、负极与电解液反应等,探明了负极和电解液反应的放热量与总放热量的占比较大,最后提出了基于温度、电压拐点、荷电状态判断的三级预警策略…"
+  },
+  {
+   "term": "温度分布",
+   "english": "temperature distribution",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "9",
+   "all_total": "105",
+   "variants": [
+    "温度分布"
+   ],
+   "example": "北京工业大学王兵则[144]采用实验和仿真结合的方式构建了热失控阈值模型及滥用形式判断模型,发现电池电压在不同滥用情形下变化明显,并提出一种可以实现模组温度分布推算、故障电池位置识别的预警方法。"
+  },
+  {
+   "term": "电滥用",
+   "english": "electrical abuse",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "9",
+   "all_total": "34",
+   "variants": [
+    "电滥用"
+   ],
+   "example": "1.2国内外研究现状1.2.1锂离子电池单体热失控“热失控”是指电池在遭受热滥用、电滥用和机械滥用后,内部发生放热连锁反应并导致电池急剧升温而过热的现象[14]。"
+  },
+  {
+   "term": "安全风险",
+   "english": "safety risk",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "8",
+   "all_total": "3480",
+   "variants": [
+    "安全风险"
+   ],
+   "example": "2014年中国科学技术大学平平[20]通过自行搭建的实验平台对磷酸铁锂(LithiumIronPhosphate,LFP)/石墨电池的火灾行为和安全风险进行了系统分析,揭示了全电池体系在不同边界条件下的热失控行为,并创新性地提出了一种基于去…"
+  },
+  {
+   "term": "机器学习",
+   "english": "machine learning",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "8",
+   "all_total": "165",
+   "variants": [
+    "机器学习"
+   ],
+   "example": "Dave等将机器人实验平台与机器学习相结合,通过贝叶斯优化实现电解液配方的自主筛选,并在软包电池上验证了所筛选电解液的快充性能[115]。"
+  },
+  {
+   "term": "基于模型",
+   "english": "model-based",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "6",
+   "all_total": "119",
+   "variants": [
+    "基于模型"
+   ],
+   "example": "中国科学技术大学Jia等[64]探讨了预紧力对电池热失控演化特征及排气行为的影响机制,发现对电池施加的预紧力越大,其安全阀将更早开启泄压;并建立了热失控危害评估模型,基于模型进行量化分析得出3kN预紧力下电池热失控危害程度最低。"
+  },
+  {
+   "term": "热失控特性",
+   "english": "thermal runaway characteristics",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "6",
+   "all_total": "66",
+   "variants": [
+    "热失控特性"
+   ],
+   "example": "不同正极材料电池热失控行为存在较大差异[34],研究不同正极材料电池的热失控特性对于针对电池制定差异化的安全管理策略具有重要指导意义。"
+  },
+  {
+   "term": "数据驱动方法",
+   "english": "data-driven method",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "6",
+   "all_total": "21",
+   "variants": [
+    "数据驱动方法"
+   ],
+   "example": "在此基础上,数据驱动方法通过学习充电参数与性能之间的映射,进一步提高了有限实验或仿真资源的利用效率。"
+  },
+  {
+   "term": "微过充",
+   "english": "micro-overcharge",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "5",
+   "all_total": "672",
+   "variants": [
+    "微过充"
+   ],
+   "example": "刘家龙[24]进一步研究了电池微过充老化对电池安全性能的影响,发现微过充循环可引起电池活性物质损失和阻抗增加,进而增大热失控风险。"
+  },
+  {
+   "term": "神经网络",
+   "english": "neural network",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "5",
+   "all_total": "556",
+   "variants": [
+    "神经网络"
+   ],
+   "example": "中国民用航空飞行学院张俐恒[126]基于人工神经网络构建了热失控预警模型,结合梯度提升算法(eXtremeGradientBoosting,XGBoost)规则制定了四级预警策略,对100%SOC电池热失控预警准确率达到96.67%;且该研…"
+  },
+  {
+   "term": "充电截止电压",
+   "english": "charge cut-off voltage",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "5",
+   "all_total": "272",
+   "variants": [
+    "充电截止电压"
+   ],
+   "example": "该款电池的额定电压为3.2V,最大充电截止电压和最小放电截止电压分别为3.65V和2.0V。"
+  },
+  {
+   "term": "泛化能力/泛化性",
+   "english": "generalization",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "5",
+   "all_total": "89",
+   "variants": [
+    "泛化性",
+    "泛化能力",
+    "泛化能力/泛化性"
+   ],
+   "example": "但这类方法的样本覆盖和跨工况泛化能力有限,约束判断的可靠性依赖物理模型或实验,不同研究对充电时间、能量损耗、循环寿命和计算预算的定义也不尽相同,难以直接比较[30]。"
+  },
+  {
+   "term": "失效机理",
+   "english": "failure mechanism",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "5",
+   "all_total": "38",
+   "variants": [
+    "失效机理"
+   ],
+   "example": "潘岳[29]重点研究了缺陷电池的失效机理,实验揭示了两条不同的金属异物缺陷致内短路的演化路径:电化学路径和机械路径,开发了一种基于局部异常因子的金属异物电池检测方法。"
+  },
+  {
+   "term": "老化机制",
+   "english": "aging mechanism",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "5",
+   "all_total": "7",
+   "variants": [
+    "老化机制"
+   ],
+   "example": "电化学–热耦合模型(如P2D)正极负极Li+热量内部状态预测浓度/电势/温度...c(x,t),φ(x,t),T(x,t)...约束优化mintcharge物理约束⚫可获取内部状态、可引入物理约束;⚫受模型精度限制;⚫参数寻优计算量大数据与…"
+  },
+  {
+   "term": "生命周期评价（LCA）",
+   "english": "life cycle assessment",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "4",
+   "all_total": "100",
+   "variants": [
+    "LCA",
+    "生命周期评价",
+    "生命周期评价（LCA）"
+   ],
+   "example": "本章以一款13Ah商用高比能软包锂离子电池为研究对象,建立了统一的实验方法:首先介绍了电池的材料体系与实验平台;然后建立了容量标定、准开路电压(OpenCircuitVoltage,OCV)测试、半电池测试和多倍率与间歇充电测试等性能标定方…"
+  },
+  {
+   "term": "镍钴锰氧化物",
+   "english": "nickel cobalt manganese oxide",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "4",
+   "all_total": "13",
+   "variants": [
+    "镍钴锰",
+    "镍钴锰氧化物"
+   ],
+   "example": "验证了该预警方法对磷酸铁锂和三元镍钴锰酸锂两种材料体系的软包和硬壳电池单体,在过充和过热两种触发方式下均有效。"
+  },
+  {
+   "term": "预测模型",
+   "english": "prediction model",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "3",
+   "all_total": "438",
+   "variants": [
+    "预测模型"
+   ],
+   "example": "与预先随机生成样本的方式不同,主动学习首先利用已有样本建立预测模型,再依据预测不确定性、信息增益或预期性能改进等准则,选择具有较高评价价值的候选样本进行下一轮实验或仿真。"
+  },
+  {
+   "term": "热失控机理",
+   "english": "thermal runaway mechanism",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "3",
+   "all_total": "47",
+   "variants": [
+    "热失控机理"
+   ],
+   "example": "毛斌斌[23]深入探究了三元18650锂离子电池的热失控机理,量化了在自然通风条件下电池的热失控临界环境温度为149.6°C;并基于热失控压力和温度数据,建立了锂离子电池热失控产气动力学模型,预测了电池内压演化过程和安全阀泄放条件。"
+  },
+  {
+   "term": "电-热耦合模型",
+   "english": "electro-thermal coupled model",
+   "category": "状态/参数",
+   "priority": "★",
+   "ref_total": "3",
+   "all_total": "3",
+   "variants": [
+    "电-热耦合模型"
+   ],
+   "example": "河北工业大学Lyu等[84]通过构建电-热耦合模型与集总参数热失控模型,系统分析了极耳过热引发的单体电池热失控行为及不同极耳连接方式下电池模组内的热失控传播规律,揭示了极耳过热可以在高倍率充放电过程中引发较为严重的热安全灾害。"
+  },
+  {
+   "term": "电化学储能",
+   "english": "electrochemical energy storage",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "3",
+   "all_total": "19",
+   "variants": [
+    "电化学储能"
+   ],
+   "example": "发展以锂离子电池为代表的电化学储能技术是构建新型电力系统的关键支撑。"
+  },
+  {
+   "term": "生命周期/全生命周期",
+   "english": "life cycle",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "2",
+   "all_total": "1786",
+   "variants": [
+    "全生命周期",
+    "生命周期",
+    "生命周期/全生命周期"
+   ],
+   "example": "(2)面向全生命周期的老化自适应快充策略。"
+  },
+  {
+   "term": "预警模型",
+   "english": "early warning model",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "2",
+   "all_total": "490",
+   "variants": [
+    "预警模型"
+   ],
+   "example": "中国民用航空飞行学院张俐恒[126]基于人工神经网络构建了热失控预警模型,结合梯度提升算法(eXtremeGradientBoosting,XGBoost)规则制定了四级预警策略,对100%SOC电池热失控预警准确率达到96.67%;且该研…"
+  },
+  {
+   "term": "关联规则挖掘",
+   "english": "association rule mining",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "2",
+   "all_total": "304",
+   "variants": [
+    "关联规则",
+    "关联规则挖掘"
+   ],
+   "example": "Wang等[140]应用关联规则挖掘的方法,结合电压、温度和压力参数,提出了多参量耦合的锂离子电池热失控预警方法,基于多参量耦合技术实现了电池热失控早期预警,预警裕度最高可达474s,同时通过实验测试分析了预警阈值的有效性,并验证了该热失控…"
+  },
+  {
+   "term": "新能源汽车",
+   "english": "new energy vehicle",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "2",
+   "all_total": "136",
+   "variants": [
+    "新能源汽车"
+   ],
+   "example": "第一章绪论1.1研究背景及意义1.1.1研究背景锂离子电池(Lithium-IonBattery,LIB)凭借较高的比能量、较长的循环寿命和较低的自放电率,应用范围已从消费电子拓展至“上天、入地、下海”的多个领域,覆盖新能源汽车、储能电站、…"
+  },
+  {
+   "term": "热失控判据",
+   "english": "thermal runaway criterion",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "2",
+   "all_total": "32",
+   "variants": [
+    "热失控判据"
+   ],
+   "example": "然而,在0°C环境温度下,电池最高温度仅约125°C,最大温升速率仅约0.8°C/s,低于热失控判据1.0°C/s。"
+  },
+  {
+   "term": "储能电池",
+   "english": "energy storage battery",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "2",
+   "all_total": "3",
+   "variants": [
+    "储能电池"
+   ],
+   "example": "2电池单体过充热失控多场信号演变时序及机理研究2.1引言磷酸铁锂电池单体是当前储能电池系统中重要的组成单元,电池单体性能直接影响其使用寿命,也制约整个电池系统运行的安全性和可靠性。"
+  },
+  {
+   "term": "故障诊断",
+   "english": "fault diagnosis",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "414",
+   "variants": [
+    "故障诊断"
+   ],
+   "example": "本文三个方面的工作分别具有以下研究意义:(1)通过建立高比能电池的电-热耦合机理模型,能够准确模拟电池在使用过程中的电压、温度、负极电位等内外特性,从而推动高比能电池状态监测、故障诊断和充电控制等技术的发展,对高比能电池的智能管理具有重要意…"
+  },
+  {
+   "term": "深度学习",
+   "english": "deep learning",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "264",
+   "variants": [
+    "深度学习"
+   ],
+   "example": "庞晓青等[132]研究了大尺寸快充电池的分布式温度估计,李毅超等[133]将深度学习与粒子群算法用于核温估计;雷晶晶等[134]和沈珍华等[135]分别研究了基于电化学阻抗谱及多频阻抗信息的内部温度估计。"
+  },
+  {
+   "term": "特征提取",
+   "english": "feature extraction",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "252",
+   "variants": [
+    "特征提取"
+   ],
+   "example": "电池充电过程的容量–电压曲线对Q–V曲线进行微分变换不同老化阶段的IC曲线对比提取定量特征用于状态分析2.53.54.5容量Q(Ah)dQdVIC(V)=dQdV2.53.54.50.51.5IC(AhV−1)新鲜电池中期老化老化后2.53…"
+  },
+  {
+   "term": "三元锂离子电池",
+   "english": "ternary lithium-ion battery",
+   "category": "研究对象/材料",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "197",
+   "variants": [
+    "三元锂电池",
+    "三元锂离子电池"
+   ],
+   "example": "中国科学技术大学李煌等[101]通过实验系统研究了三元锂离子电池热失控传播机制,发现通过增加电池间距可以改变电池间的热传递路径,增大电芯之间的间距能够延长热扩散时间间隔。"
+  },
+  {
+   "term": "风险等级",
+   "english": "risk level",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "158",
+   "variants": [
+    "风险等级"
+   ],
+   "example": "因此,亟需基于电池失效热溢过程中膨胀力信号的演变特征,划分电池热失控前的风险等级,建立基于多场信号特征的电池热失控早期预警方法。"
+  },
+  {
+   "term": "鲁棒性",
+   "english": "robustness",
+   "category": "方法/算法",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "75",
+   "variants": [
+    "鲁棒性"
+   ],
+   "example": "在以策略寻优为目标的任务中,还需要兼顾候选方表1.3模型仿真快充策略的主要路线对比研究路线主要优势局限等效电路优化[70–71]基于端电压与热响应,优化充电时间、能量损耗等目标结构简单、求解快速,便于控制实现不求解局部电极状态,难以建立析锂…"
+  },
+  {
+   "term": "放热反应",
+   "english": "exothermic reaction",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "68",
+   "variants": [
+    "放热反应"
+   ],
+   "example": "NCM811电池达到67.6%,表明高镍NCM电池放热反应更为剧烈,其在热失控过程中具有更大的危险性。"
+  },
+  {
+   "term": "机械滥用",
+   "english": "mechanical abuse",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "51",
+   "variants": [
+    "机械滥用"
+   ],
+   "example": "1.2国内外研究现状1.2.1锂离子电池单体热失控“热失控”是指电池在遭受热滥用、电滥用和机械滥用后,内部发生放热连锁反应并导致电池急剧升温而过热的现象[14]。"
+  },
+  {
+   "term": "多级预警",
+   "english": "multi-level warning",
+   "category": "故障/预警",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "22",
+   "variants": [
+    "多级预警"
+   ],
+   "example": "武汉理工大学Zhang等[143]针对LFP电池过充热失控问题,提出了多级预警策略,通过监测电压转折点、温度及气体产生,设定了具体的预警阈值,实现了电池热失控分级预警。"
+  },
+  {
+   "term": "热风险",
+   "english": "thermal risk",
+   "category": "热失控/滥用",
+   "priority": "★",
+   "ref_total": "1",
+   "all_total": "16",
+   "variants": [
+    "热风险"
+   ],
+   "example": "因此,在高比能电池快充策略优化过程中,必须综合考虑析锂风险和过热风险等关键因素,以实现安全、高效的快速充电。"
+  },
+  {
+   "term": "电梯安全",
+   "english": "elevator safety",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "2713",
+   "variants": [
+    "电梯安全"
+   ],
+   "example": "在明确了电梯全生命周期安全风险相关概念并构建理论框架的基础上,首先,设计了电梯安全风险文本中文分词、文本"
+  },
+  {
+   "term": "风险要素（风险因素）",
+   "english": "risk factor",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "1109",
+   "variants": [
+    "风险因素",
+    "风险要素",
+    "风险要素（风险因素）"
+   ],
+   "example": "第三章,电梯全生命周期安全风险要素提取研究。"
+  },
+  {
+   "term": "风险预警",
+   "english": "risk early warning",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "1039",
+   "variants": [
+    "风险预警"
+   ],
+   "example": "本章的理论框架研究为后续风险识别、风险预警与风险联防联控的研究奠定了理论与框架基础。"
+  },
+  {
+   "term": "安全风险要素",
+   "english": "safety risk factor",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "755",
+   "variants": [
+    "安全风险要素"
+   ],
+   "example": "第三章,电梯全生命周期安全风险要素提取研究。"
+  },
+  {
+   "term": "短路故障",
+   "english": "short circuit fault",
+   "category": "热失控/滥用",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "638",
+   "variants": [
+    "短路故障"
+   ],
+   "example": "为此,本文主要在以下几方面展开研究工作:电池短路故障诱因复杂、种类多样。"
+  },
+  {
+   "term": "瓦斯浓度",
+   "english": "methane concentration",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "475",
+   "variants": [
+    "瓦斯浓度"
+   ],
+   "example": "但是,传统瓦斯浓度预测方法依赖于特征工程,才能有效进行预测。"
+  },
+  {
+   "term": "长短期记忆网络（LSTM）",
+   "english": "long short-term memory",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "410",
+   "variants": [
+    "LSTM",
+    "长短期记忆",
+    "长短期记忆网络",
+    "长短期记忆网络（LSTM）"
+   ],
+   "example": "接着,利用LSTM神经网络预测轴承的退化状态。"
+  },
+  {
+   "term": "联防联控",
+   "english": "joint prevention and control",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "322",
+   "variants": [
+    "联防联控"
+   ],
+   "example": "本章的理论框架研究为后续风险识别、风险预警与风险联防联控的研究奠定了理论与框架基础。"
+  },
+  {
+   "term": "生理信息（感知）",
+   "english": "physiological information",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "316",
+   "variants": [
+    "感知",
+    "生理信息",
+    "生理信息（感知）"
+   ],
+   "example": "(2)提出了自然条件下基于信号对比学习的非接触式生理信息感知方法。"
+  },
+  {
+   "term": "短路电阻",
+   "english": "short circuit resistance",
+   "category": "热失控/滥用",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "281",
+   "variants": [
+    "短路电阻"
+   ],
+   "example": "增大刺针直径不仅降低了等效短路电阻,还通过扩大短路区域提升了短路电流峰值及最高温度。"
+  },
+  {
+   "term": "非接触",
+   "english": "non-contact",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "241",
+   "variants": [
+    "非接触"
+   ],
+   "example": "(2)提出了自然条件下基于信号对比学习的非接触式生理信息感知方法。"
+  },
+  {
+   "term": "风险防控",
+   "english": "risk prevention and control",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "166",
+   "variants": [
+    "风险防控"
+   ],
+   "example": "然而,现阶段我国电梯安全风险分析与风险防控过程中存在风险智能识别、风险智能预警、风险智慧监管与风险智能防控水平不高和安全风险大数据应用程度不深以及数据驱动理念应用不足的难题。"
+  },
+  {
+   "term": "特征选择",
+   "english": "feature selection",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "172",
+   "variants": [
+    "特征选择"
+   ],
+   "example": "(2)考虑到现实数据的特征之间一般存在相互依赖关系,本文提出了一种基于图嵌入深度学习以进行特征选择的方法,并把该方法应用到微生物组学数据。"
+  },
+  {
+   "term": "文本挖掘",
+   "english": "text mining",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "127",
+   "variants": [
+    "文本挖掘"
+   ],
+   "example": "首先,从安全管理理论、安全监管理论、安全生命周期理论、风险管理理论、事故致因理论与协同治理理论六个方面对电梯全生命周期安全风险要素识别及预警的相关理论基础进行了梳理与分析;其次,确定了本文安全风险要素识别与风险预警的关键技术方法,包括用于安全风险要素识别的文本挖掘技术、关联规则挖掘技术与贝叶斯网络方法,用于安全风险预警的t分布随机近邻嵌入降维方法(t-SNE)、乌鸦搜索优化算法(CSA)与核极限学习机预测模型(KELM);最后,界定了电梯全生命周期安全风险的相关定义及风险特征,构建了数据驱动视角的电梯安全风险预警模式与系统框架,形成了安全风险识别与预警的宏观及微观研究框架。"
+  },
+  {
+   "term": "健康状态预测",
+   "english": "health state prediction",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "131",
+   "variants": [
+    "健康状态预测"
+   ],
+   "example": "结果表明,所提出的健康状态预测模型对不同型号的锂离子电池的预测结果精度较好且性能稳定。"
+  },
+  {
+   "term": "过程安全时间（工艺安全时间）",
+   "english": "process safety time",
+   "category": "热失控/滥用",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "126",
+   "variants": [
+    "工艺安全时间",
+    "过程安全时间",
+    "过程安全时间（工艺安全时间）"
+   ],
+   "example": "(2)提出一种基于工艺安全时间的故障模式响应热失控判据及本质安全优化设计方法。"
+  },
+  {
+   "term": "动力锂离子电池",
+   "english": "power lithium-ion battery",
+   "category": "研究对象/材料",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "125",
+   "variants": [
+    "动力锂电池",
+    "动力锂离子电池"
+   ],
+   "example": "新能源汽车的快速发展对动力锂离子电池的安全性和耐久性提出了更高要求。"
+  },
+  {
+   "term": "贝叶斯网络",
+   "english": "bayesian network",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "97",
+   "variants": [
+    "贝叶斯网络"
+   ],
+   "example": "首先,从安全管理理论、安全监管理论、安全生命周期理论、风险管理理论、事故致因理论与协同治理理论六个方面对电梯全生命周期安全风险要素识别及预警的相关理论基础进行了梳理与分析;其次,确定了本文安全风险要素识别与风险预警的关键技术方法,包括用于安全风险要素识别的文本挖掘技术、关联规则挖掘技术与贝叶斯网络方法,用于安全风险预警的t分布随机近邻嵌入降维方法(t-SNE)、乌鸦搜索优化算法(CSA)与核极限学习机预测模型(KELM);最后,界定了电梯全生命周期安全风险的相关定义及风险特征,构建了数据驱动视角的电梯安全风险预警模式与系统框架,形成了安全风险识别与预警的宏观及微观研究框架。"
+  },
+  {
+   "term": "图卷积网络/图卷积",
+   "english": "graph convolutional network",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "96",
+   "variants": [
+    "图卷积",
+    "图卷积网络",
+    "图卷积网络/图卷积"
+   ],
+   "example": ".本文在传感器带有工作面信息的前提下,提出了针对工作面所有传感器的基于图卷积网络的预测模型。"
+  },
+  {
+   "term": "注意力机制",
+   "english": "attention mechanism",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "94",
+   "variants": [
+    "注意力机制"
+   ],
+   "example": ".本文提出了针对单一目标传感器的基于注意力机制的预测模型,提升了现有方法在瓦斯浓度预测任务上的准确性。"
+  },
+  {
+   "term": "故障诊断模型",
+   "english": "fault diagnosis model",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "94",
+   "variants": [
+    "故障诊断模型"
+   ],
+   "example": "本文针对该数据特征,设计了一类故障诊断模型对锂电子电池进行仿真分析。"
+  },
+  {
+   "term": "多目标优化",
+   "english": "multi-objective optimization",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "92",
+   "variants": [
+    "多目标优化"
+   ],
+   "example": "在环境影响、装机容量和材料成本等多重目标下,利用多目标优化模型,探索锂电池未来经济与环境效益平衡发展的最优路径。"
+  },
+  {
+   "term": "不确定性量化",
+   "english": "uncertainty quantification",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "75",
+   "variants": [
+    "不确定性量化"
+   ],
+   "example": ".本文提出了一种综合的不确定性量化方法,在瓦斯浓度预测任务中进行了深度学习不确定性量化研究。"
+  },
+  {
+   "term": "多源异构数据",
+   "english": "multi-source heterogeneous data",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "73",
+   "variants": [
+    "多源异构数据"
+   ],
+   "example": "未来可考虑引入深度学习等先进算法,实现多源异构数据的协同分析,提升故障诊断的准确性和鲁棒性。"
+  },
+  {
+   "term": "外部温度",
+   "english": "external temperature",
+   "category": "热失控/滥用",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "79",
+   "variants": [
+    "外部温度"
+   ],
+   "example": "目前温度监测主要基于锂离子电池外部温度,无法及时准确反映电池热失控状态,因此难以保证电池安全预警的准确性和实时性;而内部温度可以实现对锂离子电池热失控的精准分析与提早预警。"
+  },
+  {
+   "term": "外部短路（外短路）",
+   "english": "external short circuit",
+   "category": "热失控/滥用",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "65",
+   "variants": [
+    "外短路",
+    "外部短路",
+    "外部短路（外短路）"
+   ],
+   "example": "同样,当电池单体发生外部短路时,可等效为在电池外部正负极之间并联一个电阻以消耗电量,其等效电路模型如图6.2(c)所示,其中RESC为外短路电阻,IESC为流经RESC的短路电流。"
+  },
+  {
+   "term": "本质安全（本质安全设计）",
+   "english": "inherent safety",
+   "category": "热失控/滥用",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "67",
+   "variants": [
+    "本质安全",
+    "本质安全化",
+    "本质安全设计",
+    "本质安全（本质安全设计）"
+   ],
+   "example": "(2)提出一种基于工艺安全时间的故障模式响应热失控判据及本质安全优化设计方法。"
+  },
+  {
+   "term": "可解释性",
+   "english": "interpretability",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "53",
+   "variants": [
+    "可解释性"
+   ],
+   "example": "与传统的浅层图嵌入方法相比,基于图嵌入的深度学习方法能够学习到更复杂和更深层次的抽象表示;与其他深度图学习方法表示相比,该方法具有一定的可解释性,并可用于特征学习和选择。"
+  },
+  {
+   "term": "风险评估",
+   "english": "risk assessment",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "53",
+   "variants": [
+    "风险评估"
+   ],
+   "example": "使用优化后的工艺参数,对氯苯硝化反应过程进行动态模拟,计算常见危险情景的工艺安全时间,并对该反应过程进行热风险评估。"
+  },
+  {
+   "term": "监测预警",
+   "english": "monitoring and early warning",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "47",
+   "variants": [
+    "监测预警"
+   ],
+   "example": "锂离子电池温度是其热失控监测预警的重要参数。"
+  },
+  {
+   "term": "数据融合",
+   "english": "data fusion",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "42",
+   "variants": [
+    "数据融合"
+   ],
+   "example": "(3)多模态数据融合的智能感知。"
+  },
+  {
+   "term": "物质流分析",
+   "english": "material flow analysis",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "43",
+   "variants": [
+    "物质流分析"
+   ],
+   "example": "结合自上而下的物质流分析和情景模拟分析,从需求端出发,对我国纯电动汽车的需求量、锂电池的需求量及报废量、关键材料的再利用潜力进行动态模拟。"
+  },
+  {
+   "term": "智能预警",
+   "english": "intelligent early warning",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "39",
+   "variants": [
+    "智能预警"
+   ],
+   "example": "然而,现阶段我国电梯安全风险分析与风险防控过程中存在风险智能识别、风险智能预警、风险智慧监管与风险智能防控水平不高和安全风险大数据应用程度不深以及数据驱动理念应用不足的难题。"
+  },
+  {
+   "term": "失效行为",
+   "english": "failure behavior",
+   "category": "状态/参数",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "35",
+   "variants": [
+    "失效行为"
+   ],
+   "example": "从宏观和微观层面研究了锂离子电池微过充循环后的失效行为和失效机理,创新性地提出将失效行为和类型分为四类,并通过电压、电流、温度、容量和容量增量值符号变化进行定性阐释。"
+  },
+  {
+   "term": "故障类型辨识",
+   "english": "fault type identification",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "32",
+   "variants": [
+    "故障类型识别",
+    "故障类型辨识"
+   ],
+   "example": "针对短路故障与其他多类故障存在特征混叠干扰、以及数据域偏移导致的故障类型识别精度低、识别泛化性差的问题,提出一种基于电池仿真模型的多源域泛化框架,适用于多种运行工况和有限数据场景下的多故障类型辨识。"
+  },
+  {
+   "term": "应急处置",
+   "english": "emergency disposal",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "22",
+   "variants": [
+    "应急处置"
+   ],
+   "example": "通过运用动态模拟对反应器的动态行为开展研究,模拟危险情景分析其产生的后果,并给出行之有效的应急处置措施。"
+  },
+  {
+   "term": "评价指标体系",
+   "english": "evaluation index system",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "22",
+   "variants": [
+    "指标体系",
+    "评价指标体系"
+   ],
+   "example": "于源(2012)基于安全保护装置、安全运行管理、设备维护检修等维度构建了电梯安全风险评价指标体系,并以此为基础构建了电梯安全风险评估模型[55]。"
+  },
+  {
+   "term": "域泛化",
+   "english": "domain generalization",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "21",
+   "variants": [
+    "域泛化",
+    "多源域泛化"
+   ],
+   "example": "针对短路故障与其他多类故障存在特征混叠干扰、以及数据域偏移导致的故障类型识别精度低、识别泛化性差的问题,提出一种基于电池仿真模型的多源域泛化框架,适用于多种运行工况和有限数据场景下的多故障类型辨识。"
+  },
+  {
+   "term": "特征工程",
+   "english": "feature engineering",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "17",
+   "variants": [
+    "特征工程"
+   ],
+   "example": "但是,传统瓦斯浓度预测方法依赖于特征工程,才能有效进行预测。"
+  },
+  {
+   "term": "迁移学习",
+   "english": "transfer learning",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "16",
+   "variants": [
+    "迁移学习"
+   ],
+   "example": "具体而言,将短路、低容量及连接故障的动态特性耦合至电池电化学-老化-热模型中,通过模型仿真提供了在不同工况、温度、故障类型及严重程度下高质量、全面的训练数据集;提出遗忘因子非线性变换处理电池原始数据,捕捉时间依赖性并放大异常信号;结合域对抗迁移学习与残差网络提取故障特征,有效降低运行工况对故障诊断的影响。"
+  },
+  {
+   "term": "情景模拟",
+   "english": "scenario simulation",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "14",
+   "variants": [
+    "情景模拟"
+   ],
+   "example": "(1)理论意义借助全生命周期理论、物质流理论以及情景模拟分析方法,构建了“纯电动汽车-锂电池-关键材料-环境影响”耦合模型,探究了由纯电动汽车需求驱动的动力锂电池及其关键材料的物质流与环境影响之间的交互机制。"
+  },
+  {
+   "term": "健康指数",
+   "english": "health index",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "11",
+   "variants": [
+    "健康指数"
+   ],
+   "example": "利用构造改进健康指数(Modifiedhealthindex,MHI)将主要故障特征信息进行函数化后反映轴承的健康状态,单故障模式实验证明该方法能够克服传统的健康指数(Healthindex,HI)的不足,如计算退化状态时产生NaNs值(Notanumber)导致HI无法反映轴承单故障模式下的健康状态。"
+  },
+  {
+   "term": "多级安全预警",
+   "english": "multi-level safety warning",
+   "category": "故障/预警",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "6",
+   "variants": [
+    "多级安全预警"
+   ],
+   "example": "首先分析了短路故障的触发类型、损伤原理和外部特性;然后构建了电池短路故障的等效电路模型和电化学模型,并搭建了电池测试平台,为分析故障特征的变化规律提供了仿真和实验条件,也为进一步研究电池短路故障诊断、多级安全预警等核心管理算法奠定基础。"
+  },
+  {
+   "term": "案例研究",
+   "english": "case study",
+   "category": "方法/算法",
+   "priority": "",
+   "ref_total": "0",
+   "all_total": "5",
+   "variants": [
+    "案例研究"
+   ],
+   "example": "案例研究结果表明,最优反应器网络配置为三个体积不同的间歇反应器并联结构,相较于单反应器,在安全性相同的条件下,反应时间缩短了64%,年度总利润增加了23%。"
+  }
+ ]
+}
