@@ -42,14 +42,14 @@
 将仓库放到用户级 skills 目录：
 
 ```bash
-git clone https://github.com/<github-username>/zh-thesis-corpus-polish.git \
+git clone https://github.com/github22219/zh-thesis-corpus-polish.git \
   "$HOME/.agents/skills/zh-thesis-corpus-polish"
 ```
 
 Windows PowerShell：
 
 ```powershell
-git clone https://github.com/<github-username>/zh-thesis-corpus-polish.git "$env:USERPROFILE\.agents\skills\zh-thesis-corpus-polish"
+git clone https://github.com/github22219/zh-thesis-corpus-polish.git "$env:USERPROFILE\.agents\skills\zh-thesis-corpus-polish"
 ```
 
 也可以直接把整个文件夹复制到 `~/.agents/skills/` 下。安装后，在支持的 Agent 中直接说：
